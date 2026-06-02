@@ -14,6 +14,8 @@ colors:
   "editorWhitespace.foreground":          ui.whitespace
   "editorGutter.background":              ui.bg_gutter
   "editorWidget.background":              vscode.editor_widget_bg
+  "editorWidget.border":                  vscode.editor_widget_bg
+  "widget.border":                        vscode.editor_widget_bg
 
   # Editor groups / tabs
   "editorGroupHeader.tabsBackground":     ui.bg
@@ -36,6 +38,15 @@ colors:
 
   # Input
   "input.background":                     vscode.input_bg
+  "input.border":                         vscode.input_bg
+
+  # Quick input / command palette
+  "quickInput.background":                vscode.editor_widget_bg
+  "quickInput.foreground":                ui.fg
+  "quickInputTitle.background":           vscode.editor_widget_bg
+  "quickInputList.focusBackground":       ui.bg_tab_active
+  "quickInputList.focusForeground":       ui.fg_strong
+  "pickerGroup.border":                   vscode.editor_widget_bg
 
   # Button
   "button.background":                    vscode.button_bg

@@ -1,0 +1,19 @@
+# codex.yaml - Gyoon tokens -> Codex app Appearance theme share strings
+
+codeThemeId: "absolutely"
+
+theme:
+  accent: accent.primary
+  contrast:
+    dark: 60
+    light: 45
+  fonts:
+    code: null
+    ui: null
+  ink: ui.fg_strong
+  opaqueWindows: true
+  semanticColors:
+    diffAdded: vcs.added
+    diffRemoved: vcs.deleted
+    skill: icon.purple
+  surface: ui.bg

@@ -121,7 +121,10 @@ TextArea:
 
 SearchEverywhere:
   "Header.background":                          ui.bg_popup
+  "Header.borderColor":                         ui.bg_popup
   "SearchField.background":                     ui.bg_input
+  "SearchField.borderColor":                    ui.bg_input
+  "SearchField.focusedBorderColor":             ui.bg_input
   "Tab.selectedBackground":                     ui.bg_selected
   "Tab.selectedForeground":                     ui.fg_strong
 
@@ -129,11 +132,12 @@ Popup:
   background:                                   ui.bg_popup
   "Header.activeBackground":                    ui.bg_popup_header
   "Header.inactiveBackground":                  ui.bg_popup_header
-  borderColor:                                  ui.border
-  separatorColor:                               ui.separator
+  borderColor:                                  ui.bg_popup
+  separatorColor:                               ui.bg_popup
 
 CompletionPopup:
   background:                                   ui.bg_completion
+  borderColor:                                  ui.bg_completion
   selectionBackground:                          ui.bg_selected
   matchForeground:                              ui.completion_match
   foreground:                                   ui.fg_completion

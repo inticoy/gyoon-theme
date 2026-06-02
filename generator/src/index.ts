@@ -6,6 +6,7 @@ import {
   generateVscodeTheme,
   generateVscodePackageJson,
 } from "./platforms/vscode.js";
+import { generateCodexTheme } from "./platforms/codex.js";
 import { generateIntellijThemeJson } from "./platforms/intellij/theme-json.js";
 import { generateIntellijEditorXml } from "./platforms/intellij/editor-xml.js";
 import { generatePluginXml } from "./platforms/intellij/plugin-xml.js";
@@ -37,6 +38,13 @@ for (const v of variants) {
 }
 generateVscodePackageJson(variants, TEMPLATES_DIR, DIST_DIR);
 console.log("  ✓ package.json");
+
+// Generate Codex app appearance themes
+console.log("\nGenerating Codex appearance themes...");
+for (const v of variants) {
+  generateCodexTheme(v, MAPPINGS_DIR, DIST_DIR);
+  console.log(`  ✓ ${v.slug}.codex-theme.txt`);
+}
 
 // Generate IntelliJ themes
 console.log("\nGenerating IntelliJ themes...");
