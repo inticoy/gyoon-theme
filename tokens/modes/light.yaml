@@ -104,6 +104,9 @@ status:
   bar_bg:         "#edf0f2"
   bar_border:     "#cdd0d2"
   bar_hover:      "#1c262c10"
+  # IntelliJ 상태바 글자. 지금 보이는 값 유지(ui.fg, 호버는 Islands Light text-default)
+  bar_fg:         "#28363e"
+  bar_fg_hover:   "#000000"
   error_fg:       "#c62828"
   warning_fg:     "#bf8803"
   info_fg:        "#0451a5"
@@ -318,6 +321,7 @@ vscode:
   terminal_bg:    "#fafbfc"
   remote_bg:      "#edf0f2"
   status_bar_bg:  "#edf0f2"
+  status_bar_fg:  "#1c262c"
   breadcrumb_bg:  "#fafbfc"
   editor_widget_bg: "#edf0f2"
   input_bg:       "#ffffff"

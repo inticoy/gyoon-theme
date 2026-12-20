@@ -40,6 +40,13 @@ colors:
   # Status bar
   "statusBar.background":                 vscode.status_bar_bg
   "statusBarItem.remoteBackground":       vscode.remote_bg
+  "statusBar.foreground":                 vscode.status_bar_fg
+  "statusBarItem.remoteForeground":       vscode.status_bar_fg
+  # 바탕을 VS Code 기본값(보라·주황·어두운 빨강·검정 반투명)으로 두는 상태는 흰 글자 유지
+  "statusBar.noFolderForeground":         "#ffffff"
+  "statusBar.debuggingForeground":        "#ffffff"
+  "statusBarItem.offlineForeground":      "#ffffff"
+  "statusBarItem.prominentForeground":    "#ffffff"
 
   # Input
   "input.background":                     vscode.input_bg

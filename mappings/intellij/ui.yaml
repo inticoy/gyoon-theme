@@ -50,6 +50,10 @@ StatusBar:
   background:                                   status.bar_bg
   borderColor:                                  "#00000000"
   hoverBackground:                              status.bar_hover
+  "Widget.foreground":                          status.bar_fg
+  "Widget.hoverForeground":                     status.bar_fg_hover
+  "Breadcrumbs.foreground":                     status.bar_fg
+  "Breadcrumbs.hoverForeground":                status.bar_fg_hover
 
 NavBar:
   borderColor:                                  ui.border
