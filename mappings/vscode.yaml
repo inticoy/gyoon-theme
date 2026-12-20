@@ -13,6 +13,11 @@ colors:
   "editorIndentGuide.activeBackground":   ui.indent_guide_active
   "editorWhitespace.foreground":          ui.whitespace
   "editorGutter.background":              ui.bg_gutter
+  "editorError.foreground":               diagnostic.error
+  "editorGutter.addedBackground":         vcs.added
+  "editorGutter.deletedBackground":       vcs.deleted
+  "diffEditor.insertedLineBackground":    vcs.diff_inserted
+  "diffEditor.removedLineBackground":     vcs.diff_deleted
   "editorWidget.background":              vscode.editor_widget_bg
   "editorWidget.border":                  vscode.editor_widget_bg
   "widget.border":                        vscode.editor_widget_bg
@@ -44,21 +49,29 @@ colors:
   "quickInput.background":                vscode.editor_widget_bg
   "quickInput.foreground":                ui.fg
   "quickInputTitle.background":           vscode.editor_widget_bg
-  "quickInputList.focusBackground":       ui.bg_tab_active
+  "quickInputList.focusBackground":       ui.bg_list_selected
   "quickInputList.focusForeground":       ui.fg_strong
   "pickerGroup.border":                   vscode.editor_widget_bg
 
-  # Button
-  "button.background":                    vscode.button_bg
-  "button.foreground":                    vscode.button_fg
+  # Button (주 버튼: 테두리 모양)
+  "button.background":                    button.default_bg
+  "button.foreground":                    button.default_fg
+  "button.border":                        button.default_border
+  "button.hoverBackground":               ui.bg_hover
+
+  # Badge (안 읽음 개수 등)
+  "badge.background":                     counter.bg
+  "badge.foreground":                     counter.fg
+  "activityBarBadge.background":          counter.bg
+  "activityBarBadge.foreground":          counter.fg
 
   # Breadcrumb
   "breadcrumb.background":                vscode.breadcrumb_bg
 
   # Lists
-  "list.activeSelectionBackground":       ui.bg_tab_active
+  "list.activeSelectionBackground":       ui.bg_list_selected
   "list.activeSelectionForeground":       ui.fg_strong
-  "list.focusOutline":                    ui.bg_tab_active
+  "list.focusOutline":                    ui.bg_list_selected
   "list.hoverBackground":                 ui.bg_hover
   "list.inactiveSelectionBackground":     ui.bg_tab_active
   "list.inactiveSelectionForeground":     ui.fg_strong

@@ -22,6 +22,7 @@ ui:
   bg_hover:       "#ffffff10"
   bg_selected:    "#ffffff40"
   bg_selected_inactive: "#ffffff20"
+  bg_list_selected: "#42555f"
   bg_scrollbar_track: "#33434e"
   bg_diff_separator: "#2d3b43"
   bg_gutter:      "#2f3f4a"
@@ -63,7 +64,7 @@ ui:
   scrollbar_thumb: "#ffffff20"
   scrollbar_thumb_hover: "#ffffff40"
 
-  caret:          "#ffc000"
+  caret:          "#ffd700"
   caret_row:      "#0000003a"
 
   line_numbers:   "#ffffff60"
@@ -91,9 +92,9 @@ accent:
 
 # ── Buttons ─────────────────────────────────
 button:
-  default_bg:     "#ffffff40"
-  default_fg:     "#ffffff"
-  default_border: "#ffffff30"
+  default_bg:     "#00000000"
+  default_fg:     "#ffd700"
+  default_border: "#ffd700"
   bg:             "#ffffff28"
   fg:             "#ffffff"
   border:         "#ffffff20"
@@ -103,18 +104,18 @@ status:
   bar_bg:         "#2d3b43"
   bar_border:     "#ffffff10"
   bar_hover:      "#ffffff18"
-  error_fg:       "#ff5134"
+  error_fg:       "#ff6e78"
   warning_fg:     "#ffd100"
   info_fg:        "#72afe6"
   success:        "#2fc910"
 
 # ── Diagnostics ─────────────────────────────
 diagnostic:
-  error:          "#ff5134"
+  error:          "#ff6e78"
   warning:        "#ffd100"
   deprecated:     "#ffffff80"
   error_bg:       "#3d2020"
-  error_border:   "#ff513440"
+  error_border:   "#ff6e7840"
   warning_bg:     "#3d3520"
   search_match_bg: "#ffa34295"
 
@@ -122,7 +123,7 @@ diagnostic:
 vcs:
   added:          "#6da100"
   modified:       "#c4a600"
-  deleted:        "#bc161e"
+  deleted:        "#ff6e78"
   merged:         "#7bd7d3"
   unknown:        "#73c991"
   not_changed:    "#72afe6"
@@ -133,7 +134,7 @@ vcs:
   current_branch_bg: "#ffffff10"
   selected_branch_bg: "#ffffff20"
   diff_inserted:  "#1ab00426"
-  diff_deleted:   "#ff000033"
+  diff_deleted:   "#ff6e7833"
   diff_modified:  "#c4a60020"
   diff_conflict:  "#ffd10020"
 
@@ -150,7 +151,7 @@ file_color:
 notification:
   info_fg:        "#75beff"
   warning_fg:     "#cca700"
-  error_fg:       "#f48771"
+  error_fg:       "#ff6e78"
 
 # ── Progress ────────────────────────────────
 progress:
@@ -160,8 +161,8 @@ progress:
 
 # ── Counter ─────────────────────────────────
 counter:
-  bg:             "#713b25"
-  fg:             "#ffffff"
+  bg:             "#ffd700"
+  fg:             "#1c262c"
 
 # ── Banner ──────────────────────────────────
 banner:
@@ -174,7 +175,7 @@ icon:
   grey:           "#ffffff80"
   grey_inline:    "#ffffff60"
   grey_inline_dark: "#ffffff40"
-  red:            "#ff5134"
+  red:            "#ff6e78"
   yellow:         "#ffd700"
   green:          "#72db5c"
   blue:           "#72afe6"
@@ -206,9 +207,9 @@ syntax:
   type_param:     "#72db5c"
   annotation:     "#72db5c"
   annotation_attr: "#e2c08d"
-  string:         "#7bd7d3"
+  string:         "#f4a98c"
   string_escape:  "#ffffff"
-  string_escape_invalid: "#ff5134"
+  string_escape_invalid: "#ff6e78"
   string_template: "#ffb300"
   variable:       "#97b8e2"
   parameter:      "#e2c08d"
@@ -217,7 +218,7 @@ syntax:
   constant:       "#ceffca"
   enum_entry:     "#ceffca"
   predefined:     "#ceffca"
-  comment:        "#808080"
+  comment:        "#a0aab2"
   doc_comment_tag: "#97b8e2"
   doc_comment_tag_value: "#7bd7d3"
   doc_markup:     "#97b8e2"
@@ -227,7 +228,7 @@ syntax:
   identifier:     "#ffffff"
   label:          "#b5db24"
   matched_brace_fg: "#ffd700"
-  unmatched_brace_fg: "#ff5134"
+  unmatched_brace_fg: "#ff6e78"
   search_effect:  "#ffd700"
   write_search_effect: "#ffb300"
   text_search_effect: "#ffa342"
@@ -237,7 +238,7 @@ syntax:
   # HTML / XML
   tag_name:       "#97b8e2"
   attribute_name: "#ceffca"
-  attribute_value: "#7bd7d3"
+  attribute_value: "#f4a98c"
   tag_punctuation: "#ffffffb0"
   entity_ref:     "#97b8e2"
 
@@ -251,35 +252,35 @@ syntax:
   css_function:   "#b5db24"
   css_number:     "#ceffca"
   css_color:      "#ceffca"
-  css_url:        "#7bd7d3"
+  css_url:        "#f4a98c"
   css_keyword:    "#ffd700"
 
   # JSON
   json_key:       "#97b8e2"
-  json_string:    "#7bd7d3"
+  json_string:    "#f4a98c"
   json_number:    "#ceffca"
   json_keyword:   "#ffd700"
 
   # YAML
   yaml_key:       "#97b8e2"
-  yaml_value:     "#7bd7d3"
+  yaml_value:     "#f4a98c"
   yaml_anchor:    "#b5db24"
 
   # Markdown
   md_header:      "#97b8e2"
   md_bold:        "#ceffca"
   md_italic:      "#ffd700"
-  md_code:        "#7bd7d3"
+  md_code:        "#f4a98c"
   md_link_dest:   "#ffd700"
   md_link_text:   "#b5db24"
-  md_block_quote: "#808080"
+  md_block_quote: "#a0aab2"
   md_list_marker: "#97b8e2"
   md_hr:          "#ffffff40"
 
   # RegExp
   regex_meta:     "#ffd700"
   regex_char_class: "#97b8e2"
-  regex_quote:    "#7bd7d3"
+  regex_quote:    "#f4a98c"
   regex_quantifier: "#ceffca"
 
   # Shell
@@ -288,10 +289,10 @@ syntax:
 
   # Console
   console_normal: "#ffffffc0"
-  console_error:  "#ff5134"
+  console_error:  "#ff6e78"
   console_input:  "#7bd7d3"
   console_system: "#97b8e2"
-  log_error:      "#ff5134"
+  log_error:      "#ff6e78"
   log_warning:    "#ffd100"
   log_info:       "#72afe6"
   log_debug:      "#ffffff80"
@@ -318,6 +319,4 @@ vscode:
   status_bar_bg:  "#2d3b43"
   breadcrumb_bg:  "#354550"
   editor_widget_bg: "#29343b"
-  button_bg:      "#ffd700"
-  button_fg:      "#000000"
   input_bg:       "#384a56"
