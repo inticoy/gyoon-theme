@@ -302,6 +302,12 @@ _when_light:
     bright_cyan:    "#165060"
     bright_white:   "#8fa190"
 
+  # 선택 #9BC19B의 10%가 목록 선택 #D0E0CF와 거의 같음. 문자열이 진홍이라 주황은 따로 둠
+  raycast:
+    selection:      "#9BC19B"
+    orange:         "#9a4a0c"
+    purple:         "#6a2fb5"
+
   vscode:
     activity_bar_bg: "#9BC19B"
     activity_bar_active_bg: "#3F833F"

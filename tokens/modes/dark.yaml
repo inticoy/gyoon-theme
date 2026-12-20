@@ -330,6 +330,14 @@ terminal:
   bright_cyan:    "#a9e5e2"
   bright_white:   "#ffffff"
 
+# ── Raycast-specific ─────────────────────────
+# Raycast는 selection 색을 선택 줄 10%, 호버 5% 투명도로 겹쳐 그린다.
+# 그래서 selection은 그 10%를 바탕에 겹치면 bg_list_selected와 비슷해지는 진한 색이다.
+raycast:
+  selection:      "#ffffff"
+  orange:         "#f4a98c"   # 문자열 살구색
+  purple:         "#b8a6f5"
+
 # ── VSCode-specific workbench colors ────────
 vscode:
   activity_bar_bg: "#2d3b43"

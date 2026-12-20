@@ -8,6 +8,7 @@ import {
 } from "./platforms/vscode.js";
 import { generateCodexTheme } from "./platforms/codex.js";
 import { generateOrcaPlugin } from "./platforms/orca.js";
+import { generateRaycastThemes } from "./platforms/raycast.js";
 import { generateIntellijThemeJson } from "./platforms/intellij/theme-json.js";
 import { generateIntellijEditorXml } from "./platforms/intellij/editor-xml.js";
 import { generatePluginXml } from "./platforms/intellij/plugin-xml.js";
@@ -52,6 +53,11 @@ console.log("\nGenerating Orca theme plugin...");
 const { version } = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf-8"));
 generateOrcaPlugin(variants, MAPPINGS_DIR, DIST_DIR, version);
 console.log(`  ✓ orca/orca-plugin.json (${version}), ${variants.length} themes, ${variants.length} terminal themes`);
+
+// Generate Raycast theme links
+console.log("\nGenerating Raycast themes...");
+generateRaycastThemes(variants, MAPPINGS_DIR, DIST_DIR);
+console.log(`  ✓ raycast/links.json, links.txt, index.html, ${variants.length} themes`);
 
 // Generate IntelliJ themes
 console.log("\nGenerating IntelliJ themes...");

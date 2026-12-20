@@ -1,0 +1,25 @@
+# raycast.yaml — Gyoon tokens → Raycast 사용자 테마 (dist/raycast)
+#
+# 형식 근거: github.com/raycast/ray-so
+#   app/(navigation)/themes/lib/url.ts   makeRaycastImportUrl (설치 딥링크, colors 12개 순서)
+#   app/(navigation)/themes/lib/theme.ts Theme 타입, makeThemeObjectFromParams (공유 링크)
+# colors의 순서가 링크의 colors= 순서다. 투명도가 있는 값은 background 위에 겹쳐 불투명으로 푼다.
+# authorUsername은 넣지 않는다(Raycast는 가져올 때 쓰지 않고, 남의 계정 이름과 겹칠 수 있음).
+
+theme:
+  author: "Gyoon"
+  version: "1"
+
+colors:
+  background:          ui.bg_editor
+  backgroundSecondary: vscode.sidebar_bg
+  text:                ui.fg_strong
+  selection:           raycast.selection
+  loader:              button.default_border
+  red:                 terminal.red
+  orange:              raycast.orange
+  yellow:              terminal.yellow
+  green:               terminal.green
+  blue:                terminal.blue
+  purple:              raycast.purple
+  magenta:             terminal.magenta
