@@ -308,6 +308,12 @@ _when_light:
     orange:         "#9a4a0c"
     purple:         "#6a2fb5"
 
+  # 선택 바탕은 사이드바보다 한 단계 어두운 회녹색(bg_deep)
+  orca:
+    sidebar_ring:   "#768978"
+    sidebar_accent: "#B4C5B5"
+    sidebar_active: "#B4C5B5"
+
   vscode:
     activity_bar_bg: "#9BC19B"
     activity_bar_active_bg: "#3F833F"
@@ -402,6 +408,11 @@ _when_dark:
   # 터미널 색은 Dark와 같음. 흐린 회색만 숲색 주석과 맞춤
   terminal:
     bright_black:   "#a0b0a6"
+
+  orca:
+    sidebar_ring:   "#738378"
+    sidebar_accent: "#425f4b"   # 목록 선택과 같은 회녹색
+    sidebar_active: "#425f4b"
 
   vscode:
     activity_bar_bg: "#2d4334"

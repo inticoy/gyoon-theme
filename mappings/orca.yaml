@@ -43,6 +43,11 @@ tokens:
   "--accent-foreground":    { color: ui.fg_strong, over: "--accent" }
   "--ring":                 button.default_border
   "--sidebar-foreground":   { color: ui.fg, over: "--sidebar" }
+  # 사이드바 선택 표시. 정하지 않으면 Orca가 --ring(강조색)과 --accent에서 가져와
+  # 선택 카드 테두리가 금색이 된다
+  "--sidebar-ring":         orca.sidebar_ring
+  "--sidebar-accent":       orca.sidebar_accent
+  "--worktree-sidebar-active": orca.sidebar_active
 
 terminal:
   foreground:     syntax.text

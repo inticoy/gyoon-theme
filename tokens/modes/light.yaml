@@ -340,6 +340,15 @@ raycast:
   orange:         "#a84b26"   # 문자열 색
   purple:         "#6a45c9"
 
+# ── Orca-specific ───────────────────────────
+# 사이드바 선택 표시는 회색 단계. 금색은 배지·주 버튼 같은 작은 신호에만 쓴다.
+# sidebar_ring: 글자색 44%를 사이드바 바탕에 섞은 회색(Orca 사이드바 틴트 계산과 같음)
+# 선택 바탕은 사이드바보다 한 단계 어두운 회색
+orca:
+  sidebar_ring:   "#969ea3"
+  sidebar_accent: "#dde0e2"
+  sidebar_active: "#dde0e2"
+
 # ── VSCode-specific workbench colors ────────
 vscode:
   activity_bar_bg: "#edf0f2"
