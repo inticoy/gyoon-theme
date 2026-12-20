@@ -361,6 +361,8 @@ _when_dark:
     focus_border:   "#86c000"
     caret:          "#86c000"
     line_number_active: "#86c000"
+    # 바탕이 Dark보다 밝아 Dark 값(a0)으로는 입력창 바탕 대비가 4.5 미만이라 조금 밝게
+    fg_subtle:      "#ffffffb0"
 
   accent:
     primary:        "#86c000"
