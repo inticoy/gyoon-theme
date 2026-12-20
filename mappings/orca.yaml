@@ -48,6 +48,12 @@ tokens:
   "--sidebar-ring":         orca.sidebar_ring
   "--sidebar-accent":       orca.sidebar_accent
   "--worktree-sidebar-active": orca.sidebar_active
+  # 오른쪽 사이드바 경계 세로선과 패널 분할선을 각 바탕과 같은 불투명 색으로 숨긴다
+  # (Orca는 투명도 5% 미만 테두리 값을 버려서 투명색은 안 됨). 구역 경계 토큰은
+  # 왼쪽 사이드바 구역 사이 가로선도 그려서 함께 사라진다. 분할선은 마우스를 올리면
+  # Orca 기본 --split-divider-hover 색으로 보인다
+  "--worktree-sidebar-section-divider": vscode.sidebar_bg
+  "--split-divider":        ui.bg_editor
 
 terminal:
   foreground:     syntax.text
