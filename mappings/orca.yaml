@@ -1,0 +1,66 @@
+# orca.yaml — Gyoon tokens → Orca 테마 플러그인 (dist/orca)
+#
+# 값이 투명도를 가지면 over에 적은 Orca 토큰 색 위에 겹쳐 불투명 색으로 푼다.
+# over를 적지 않으면 --background 위에 겹친다. 터미널 색은 터미널 바탕 위에 겹친다.
+#
+# Orca의 --accent는 호버·선택 바탕이고, 브랜드 색은 --primary다.
+# Orca는 버튼 테두리 색을 정할 수 없어 주 버튼은 강조색 채움(--primary)으로 그린다.
+
+manifest:
+  id: "gyoon-theme"
+  publisher: "geonwoo"
+  name: "Gyoon Themes"
+  description: "Gyoon Dark, Gyoon Dark Green, Gyoon Light, Gyoon Light Green. YAML 토큰에서 VS Code, IntelliJ와 함께 생성"
+  license: "MIT"
+  engines:
+    orca: ">=1.4.245"
+
+tokens:
+  "--background":           ui.bg_editor
+  "--editor-surface":       ui.bg_editor
+  "--card":                 vscode.sidebar_bg
+  "--popover":              ui.bg_popup
+  "--primary":              button.default_border
+  # 보조 버튼 바탕(VS Code·IntelliJ 보조 버튼과 같은 색)
+  "--secondary":            button.bg
+  # VS Code 기본 테마 포팅과 같은 관계: muted = 입력창 바탕
+  "--muted":                ui.bg_input
+  # 목록 선택 바탕. 사이드바 위에 겹친 색
+  "--accent":               { color: ui.bg_list_selected, over: "--sidebar" }
+  "--border":               ui.border
+  # Orca는 --input을 입력창 테두리와 30% 바탕으로 쓴다. 입력창 바탕색을 넣으면 테두리가
+  # 안 보여서, Gyoon의 컨트롤 테두리(보조 버튼 테두리)를 쓴다
+  "--input":                button.border
+  "--sidebar":              vscode.sidebar_bg
+  # 사이드바 경계 세로선을 없애려고 사이드바 바탕과 같은 색. 이 토큰은 사이드바 안
+  # 머리줄 아래 가로선, AI Vault 행 구분선도 그려서 그 선들도 함께 사라진다
+  "--sidebar-border":       vscode.sidebar_bg
+  "--foreground":           ui.fg
+  "--popover-foreground":   { color: ui.fg, over: "--popover" }
+  "--primary-foreground":   counter.fg
+  "--secondary-foreground": { color: button.fg, over: "--secondary" }
+  "--muted-foreground":     ui.fg_subtle
+  "--accent-foreground":    { color: ui.fg_strong, over: "--accent" }
+  "--ring":                 button.default_border
+  "--sidebar-foreground":   { color: ui.fg, over: "--sidebar" }
+
+terminal:
+  foreground:     syntax.text
+  background:     vscode.terminal_bg
+  cursor:         ui.caret
+  black:          terminal.black
+  red:            terminal.red
+  green:          terminal.green
+  yellow:         terminal.yellow
+  blue:           terminal.blue
+  magenta:        terminal.magenta
+  cyan:           terminal.cyan
+  white:          terminal.white
+  brightBlack:    terminal.bright_black
+  brightRed:      terminal.bright_red
+  brightGreen:    terminal.bright_green
+  brightYellow:   terminal.bright_yellow
+  brightBlue:     terminal.bright_blue
+  brightMagenta:  terminal.bright_magenta
+  brightCyan:     terminal.bright_cyan
+  brightWhite:    terminal.bright_white

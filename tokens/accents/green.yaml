@@ -43,6 +43,7 @@ _when_light:
     fg:             "#162E1A"
     fg_strong:      "#162E1A"
     fg_muted:       "#16301A80"
+    fg_subtle:      "#16301Ac0"
     fg_disabled:    "#16301A80"
     fg_breadcrumb:  "#16301A80"
     fg_breadcrumb_inactive: "#16301A60"
@@ -282,6 +283,25 @@ _when_light:
     reassigned_param: "#001080"
     reassigned_param_effect: "#001080"
 
+  # Light+ 계열 터미널 색. 밝은 색은 기본색에 검정 25%를 섞어 더 진하게 함
+  terminal:
+    black:          "#162e1a"
+    red:            "#b71c1c"
+    green:          "#2a6a2a"
+    yellow:         "#795e26"
+    blue:           "#0451a5"
+    magenta:        "#8a1f8a"
+    cyan:           "#1d6a80"
+    white:          "#6b7d6e"
+    bright_black:   "#4f5f52"
+    bright_red:     "#891515"
+    bright_green:   "#205020"
+    bright_yellow:  "#5b471d"
+    bright_blue:    "#033d7c"
+    bright_magenta: "#681768"
+    bright_cyan:    "#165060"
+    bright_white:   "#8fa190"
+
   vscode:
     activity_bar_bg: "#9BC19B"
     activity_bar_active_bg: "#3F833F"
@@ -372,6 +392,10 @@ _when_dark:
     write_search_effect: "#8cc63f"
     todo:           "#86c000"
     todo_stripe:    "#86c000"
+
+  # 터미널 색은 Dark와 같음. 흐린 회색만 숲색 주석과 맞춤
+  terminal:
+    bright_black:   "#a0b0a6"
 
   vscode:
     activity_bar_bg: "#2d4334"

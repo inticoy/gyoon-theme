@@ -1,12 +1,13 @@
 import { join, dirname } from "path";
 import { fileURLToPath } from "url";
-import { rmSync } from "fs";
+import { rmSync, readFileSync } from "fs";
 import { generateMatrix } from "./matrix.js";
 import {
   generateVscodeTheme,
   generateVscodePackageJson,
 } from "./platforms/vscode.js";
 import { generateCodexTheme } from "./platforms/codex.js";
+import { generateOrcaPlugin } from "./platforms/orca.js";
 import { generateIntellijThemeJson } from "./platforms/intellij/theme-json.js";
 import { generateIntellijEditorXml } from "./platforms/intellij/editor-xml.js";
 import { generatePluginXml } from "./platforms/intellij/plugin-xml.js";
@@ -45,6 +46,12 @@ for (const v of variants) {
   generateCodexTheme(v, MAPPINGS_DIR, DIST_DIR);
   console.log(`  ✓ ${v.slug}.codex-theme.txt`);
 }
+
+// Generate Orca theme plugin (themes + terminal themes)
+console.log("\nGenerating Orca theme plugin...");
+const { version } = JSON.parse(readFileSync(join(ROOT, "package.json"), "utf-8"));
+generateOrcaPlugin(variants, MAPPINGS_DIR, DIST_DIR, version);
+console.log(`  ✓ orca/orca-plugin.json (${version}), ${variants.length} themes, ${variants.length} terminal themes`);
 
 // Generate IntelliJ themes
 console.log("\nGenerating IntelliJ themes...");

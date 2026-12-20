@@ -3,7 +3,7 @@ import { join } from "path";
 import yaml from "js-yaml";
 import { ThemeVariant } from "../types.js";
 
-interface VscodeMapping {
+export interface VscodeMapping {
   colors: Record<string, string>;
   tokenColors: Array<{
     name?: string;
@@ -21,16 +21,52 @@ function resolveToken(ref: string, tokens: Record<string, string>): string {
   return tokens[ref] ?? ref;
 }
 
+export function loadVscodeMapping(mappingsDir: string): VscodeMapping {
+  const mappingContent = readFileSync(
+    join(mappingsDir, "vscode.yaml"),
+    "utf-8"
+  );
+  return yaml.load(mappingContent) as VscodeMapping;
+}
+
+/**
+ * tokenColors from mappings/vscode.yaml. Orca themes reuse the same rules.
+ * opaqueSuffix adds "ff" to #RRGGBB (VS Code output keeps its old format).
+ */
+export function buildTokenColors(
+  mapping: VscodeMapping,
+  tokens: Record<string, string>,
+  opts: { opaqueSuffix: boolean }
+): Array<Record<string, unknown>> {
+  const tokenColors: Array<Record<string, unknown>> = [];
+  for (const tc of mapping.tokenColors) {
+    const entry: Record<string, unknown> = {};
+    if (tc.scope) {
+      entry.scope = tc.scope;
+    }
+    const settings: Record<string, string> = {};
+    if (tc.foreground) {
+      const resolved = resolveToken(tc.foreground, tokens);
+      if (resolved) {
+        settings.foreground =
+          opts.opaqueSuffix && resolved.length === 7 ? resolved + "ff" : resolved;
+      }
+    }
+    if (tc.fontStyle) {
+      settings.fontStyle = tc.fontStyle;
+    }
+    entry.settings = settings;
+    tokenColors.push(entry);
+  }
+  return tokenColors;
+}
+
 export function generateVscodeTheme(
   variant: ThemeVariant,
   mappingsDir: string,
   distDir: string
 ): void {
-  const mappingContent = readFileSync(
-    join(mappingsDir, "vscode.yaml"),
-    "utf-8"
-  );
-  const mapping = yaml.load(mappingContent) as VscodeMapping;
+  const mapping = loadVscodeMapping(mappingsDir);
 
   const { tokens } = variant;
 
@@ -44,26 +80,7 @@ export function generateVscodeTheme(
   }
 
   // Build tokenColors
-  const tokenColors: Array<Record<string, unknown>> = [];
-  for (const tc of mapping.tokenColors) {
-    const entry: Record<string, unknown> = {};
-    if (tc.scope) {
-      entry.scope = tc.scope;
-    }
-    const settings: Record<string, string> = {};
-    if (tc.foreground) {
-      const resolved = resolveToken(tc.foreground, tokens);
-      if (resolved) {
-        // VSCode needs #RRGGBB format — ensure 'ff' suffix for full opacity
-        settings.foreground = resolved.length === 7 ? resolved + "ff" : resolved;
-      }
-    }
-    if (tc.fontStyle) {
-      settings.fontStyle = tc.fontStyle;
-    }
-    entry.settings = settings;
-    tokenColors.push(entry);
-  }
+  const tokenColors = buildTokenColors(mapping, tokens, { opaqueSuffix: true });
 
   // Build semanticTokenColors
   const semanticTokenColors: Record<string, string> = {};

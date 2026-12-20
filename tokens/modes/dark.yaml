@@ -45,6 +45,8 @@ ui:
   fg:             "#ffffffc0"
   fg_strong:      "#ffffff"
   fg_muted:       "#ffffff80"
+  # 흐리지만 읽어야 하는 글자(설명, 시각). 에디터 바탕 대비 4.5 이상
+  fg_subtle:      "#ffffffa0"
   fg_disabled:    "#ffffff40"
   fg_breadcrumb:  "#ffffff80"
   fg_breadcrumb_inactive: "#ffffff60"
@@ -306,6 +308,27 @@ syntax:
   # Reassigned parameter
   reassigned_param: "#e2c08d"
   reassigned_param_effect: "#e2c08d"
+
+# ── Terminal (ANSI 16색) ─────────────────────
+# 바탕·글자·커서는 vscode.terminal_bg, syntax.text, ui.caret을 쓴다.
+# 밝은 색은 기본색에 흰색 35%를 섞은 값. 노랑은 앰버(#ffb300)와 강조 금색(#ffd700) 짝
+terminal:
+  black:          "#1c262c"
+  red:            "#ff6e78"
+  green:          "#72db5c"
+  yellow:         "#ffb300"
+  blue:           "#97b8e2"
+  magenta:        "#e894e8"
+  cyan:           "#7bd7d3"
+  white:          "#ffffffc0"
+  bright_black:   "#a0aab2"
+  bright_red:     "#ffa1a7"
+  bright_green:   "#a3e895"
+  bright_yellow:  "#ffd700"
+  bright_blue:    "#bbd1ec"
+  bright_magenta: "#f0b9f0"
+  bright_cyan:    "#a9e5e2"
+  bright_white:   "#ffffff"
 
 # ── VSCode-specific workbench colors ────────
 vscode:
