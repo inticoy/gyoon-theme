@@ -310,6 +310,8 @@ _when_light:
 
   # 선택 바탕은 사이드바보다 한 단계 어두운 회녹색(bg_deep)
   orca:
+    primary:        "#2a6a2a"
+    ring:           "#2a6a2a"
     sidebar_ring:   "#768978"
     sidebar_accent: "#B4C5B5"
     sidebar_active: "#B4C5B5"
@@ -412,6 +414,8 @@ _when_dark:
     bright_black:   "#a0b0a6"
 
   orca:
+    primary:        "#86c000"
+    ring:           "#86c000"
     sidebar_ring:   "#738378"
     sidebar_accent: "#425f4b"   # 목록 선택과 같은 회녹색
     sidebar_active: "#425f4b"

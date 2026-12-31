@@ -345,6 +345,9 @@ raycast:
 # sidebar_ring: 글자색 44%를 사이드바 바탕에 섞은 회색(Orca 사이드바 틴트 계산과 같음)
 # 선택 바탕은 사이드바보다 한 단계 어두운 회색
 orca:
+  # 주 버튼 채움과 포커스 테두리. 금색이 튀어서 Orca에서만 회색을 쓴다(초록 테마는 accents/green.yaml)
+  primary:        "#3b4a53"
+  ring:           "#8a979f"
   sidebar_ring:   "#969ea3"
   sidebar_accent: "#dde0e2"
   sidebar_active: "#dde0e2"
